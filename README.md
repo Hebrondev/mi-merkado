@@ -4,6 +4,16 @@ Una aplicación móvil moderna, construida con React Native y Expo, diseñada pa
 
 ![Mi MerKado Logo](./assets/images/logo.png)
 
+## 💡 La inspiración detrás de Mi MerKado
+
+En casa soy el encargado de hacer las compras. Durante mucho tiempo, mi rutina consistía en llevar una nota física e ir marcando con un bolígrafo los productos a medida que los tomaba de los estantes. Al regresar a casa, esa hoja terminaba irremediablemente en la basura, y al siguiente mercado el ciclo se repetía con un papel nuevo. 
+
+Me detuve a pensar: _¿Por qué no crear una aplicación que me permita organizar mi mercado desde el celular, hacer mis compras de manera ágil y conservar un histórico?_ 
+
+Quería una herramienta que no solo me ayudara a reducir el uso de papel (aportando mi granito de arena al medio ambiente), sino que también me permitiera saber con exactitud **qué productos compré, en qué fecha, en qué tienda y a qué precio**. 
+
+Ese planteamiento fue la chispa que me inspiró. Hoy, **Mi MerKado** es una realidad: un producto mínimo viable (MVP) diseñado para solucionar un problema cotidiano de forma elegante e inteligente.
+
 ## 🌟 Características Principales
 
 - **Gestión Inteligente de Listas:** Crea listas de compras para cada ida al mercado (ej. "Mercado del 30/07/2026").
